@@ -89,6 +89,12 @@ pre { background: var(--code-bg); padding: 0.8rem; overflow-x: auto; border-radi
 pre code { background: none; padding: 0; }
 
 /* Home page */
+.intro-head { display: flex; align-items: center; gap: 1.25rem; margin-bottom: 0.75rem; }
+.headshot { width: 128px; height: 128px; border-radius: 50%; object-fit: cover; flex-shrink: 0; }
+@media (max-width: 520px) {
+  .intro-head { flex-direction: column; align-items: flex-start; gap: 0.75rem; }
+  .headshot { width: 104px; height: 104px; }
+}
 .intro .role { color: var(--muted); margin: 0 0 0.5rem; }
 .contact { font-size: 0.95rem; margin-bottom: 1.5rem; }
 .contact a { white-space: nowrap; }
