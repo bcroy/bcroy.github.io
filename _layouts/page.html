@@ -1,0 +1,9 @@
+---
+layout: default
+---
+<article class="page">
+  {%- if page.title and page.show_title != false %}
+  <h1>{{ page.title | escape }}</h1>
+  {%- endif %}
+  {{ content }}
+</article>

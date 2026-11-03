@@ -1,0 +1,15 @@
+---
+layout: default
+---
+<article class="post">
+  <p class="notes-banner">
+    <a href="{{ '/notes/' | relative_url }}">Working notes</a>: exploratory, may contain errors.
+  </p>
+  <header class="post-header">
+    <h1>{{ page.title | escape }}</h1>
+    <p class="post-meta"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time></p>
+  </header>
+  <div class="post-content">
+    {{ content }}
+  </div>
+</article>

@@ -1,0 +1,21 @@
+---
+layout: page
+title: Notes
+permalink: /notes/
+---
+<p>
+  Working notes on spectral embeddings of random graphs: random dot product graphs, stochastic
+  block models, and the geometry of their eigenvectors. Much of this grew out of a reading group
+  with Allen Gorin on work from the Johns Hopkins group. These are exploratory and may contain
+  errors.
+</p>
+
+<ul class="post-list">
+  {%- for post in site.posts %}
+  <li>
+    <a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
+    <span class="post-meta">{{ post.date | date: "%B %-d, %Y" }}</span>
+  </li>
+  {%- endfor %}
+</ul>
+<p><a href="{{ '/feed.xml' | relative_url }}">RSS feed</a></p>

@@ -1,0 +1,48 @@
+title: Brandon C. Roy
+description: >-
+  Research scientist working on measurement for language and conversation:
+  constructs, LLM and human annotation, and validation.
+tagline: Research Scientist, MIT Media Lab
+author: Brandon C. Roy
+lang: en
+url: "https://bcroy.github.io"
+baseurl: ""
+timezone: America/New_York
+
+# Contact and profile links (shown in the header block on the home page)
+email: bcroy@media.mit.edu
+scholar: "https://scholar.google.com/citations?user=YXYCJxQAAAAJ"
+linkedin: "https://www.linkedin.com/in/brandon-c-roy/"
+github_username: bcroy
+cv: /assets/Brandon-Roy-CV.pdf
+
+# Keep the original post URLs (/rdpgs/2023/10/26/...) so existing links work
+permalink: date
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  math_engine: mathjax
+  auto_ids: true
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+feed:
+  path: feed.xml
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      math: true
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

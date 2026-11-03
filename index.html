@@ -1,0 +1,102 @@
+---
+layout: default
+title: Brandon C. Roy
+---
+<section class="intro">
+  <h1>Brandon C. Roy</h1>
+  <p class="role">Research Scientist, MIT Media Lab · Head of Applied Research, MIT Center for Constructive Communication</p>
+  <p class="contact">
+    <a href="mailto:{{ site.email }}">{{ site.email }}</a><span class="sep">|</span>
+    <a href="{{ site.cv | relative_url }}">CV (PDF)</a><span class="sep">|</span>
+    <a href="{{ site.scholar }}">Google Scholar</a><span class="sep">|</span>
+    <a href="{{ site.linkedin }}">LinkedIn</a><span class="sep">|</span>
+    <a href="https://github.com/{{ site.github_username }}">GitHub</a>
+  </p>
+
+  <p>
+    I build measurements for language and conversation. My work defines constructs for what
+    happens in dialogue, operationalizes them with LLM annotators and human raters, and validates
+    them against human judgment and participants' own reports. A thread through twenty years of
+    research is how language depends on its context: the physical context of a child's home, the
+    social context of online networks, and now the moment-to-moment context of a conversation.
+  </p>
+  <p>
+    I have built the infrastructure this kind of work needs, from a patented human–machine
+    transcription system run by a 67-person annotation team to multi-model LLM annotation
+    pipelines. I spent five years shipping production ML software before my PhD, later led a data
+    science team at Twitter, and have supervised or mentored more than 80 annotators, PhD interns,
+    fellows, and students.
+  </p>
+</section>
+
+<h2>Research</h2>
+<ul class="entries">
+  <li>
+    <strong>Disclosure in conversation</strong> <span class="entry-sub">(first author, in preparation)</span><br>
+    What makes people open up? I designed two constructs, <em>personal grounding</em> (is the
+    speaker drawing on their own experience?) and <em>disclosure depth</em> (how much is at stake
+    in what they share), and measured them across facilitated community conversations, focus
+    groups, and stranger dyads, with Claude and two open-weight models as independent annotators.
+    The measures are validated against human raters and participants' post-conversation reports.
+    The questions people are asked shape how deeply they disclose.
+  </li>
+  <li>
+    <strong>Responsivity</strong> <span class="entry-sub">(<a href="https://doi.org/10.18653/v1/2025.emnlp-main.1798">EMNLP 2025</a>)</span><br>
+    Co-developed a construct for how participants listen and respond to one another. LLM
+    annotation agrees with human labels at roughly the level humans agree with each other, and
+    conversation-level responsivity metrics separate conversation types.
+  </li>
+  <li>
+    <strong>Pluralistic human judgment</strong> <span class="entry-sub">(under review)</span><br>
+    Modeling how LLMs and custom-trained models predict diverse annotators' judgments of quotes
+    taken out of context, using the Hydrangea dataset.
+  </li>
+  <li>
+    <strong>The Human Speechome Project</strong> <span class="entry-sub">(<a href="https://doi.org/10.1073/pnas.1419773112">PNAS 2015</a>)</span><br>
+    Built BlitzScribe, a semi-automatic transcription system (US Patent 8,249,870) used by 60+
+    transcribers, to transcribe the largest audio–video record of a child's home life. Showed that
+    the everyday contexts in which a child hears words predict when those words are learned.
+  </li>
+</ul>
+<p><a href="{{ '/publications/' | relative_url }}">All publications →</a></p>
+
+<h2>Experience</h2>
+<ul class="entries">
+  <li>
+    <div class="entry-head"><strong>MIT Media Lab &amp; Center for Constructive Communication</strong><span class="when">2018 – present</span></div>
+    <div class="entry-sub">Research Scientist; Head of Applied Research (Visiting Scientist, 2018–2020)</div>
+  </li>
+  <li>
+    <div class="entry-head"><strong>Cortico</strong><span class="when">2018 – 2020</span></div>
+    <div class="entry-sub">Director of Research, concurrent with MIT</div>
+  </li>
+  <li>
+    <div class="entry-head"><strong>Twitter</strong><span class="when">2014 – 2018</span></div>
+    <div class="entry-sub">Data Science Manager, HUB team; previously Data Scientist</div>
+  </li>
+  <li>
+    <div class="entry-head"><strong>MIT Media Lab &amp; Stanford University, Psychology</strong><span class="when">2013 – 2014</span></div>
+    <div class="entry-sub">Postdoctoral Associate</div>
+  </li>
+  <li>
+    <div class="entry-head"><strong>Stratify</strong><span class="when">2000 – 2005</span></div>
+    <div class="entry-sub">Software Engineer, R&amp;D: production machine learning and text processing in C++</div>
+  </li>
+</ul>
+
+<h2>Education</h2>
+<ul class="entries">
+  <li>
+    <div class="entry-head"><strong>Ph.D., Media Arts and Sciences, MIT</strong><span class="when">2013</span></div>
+    <div class="entry-sub">Thesis: <em>The Birth of a Word</em>. Advisor: Deb Roy. M.S., 2008.</div>
+  </li>
+  <li>
+    <div class="entry-head"><strong>Sc.B., Computer Science, Brown University</strong><span class="when">1999</span></div>
+  </li>
+</ul>
+
+<h2>Notes</h2>
+<p>
+  <a href="{{ '/notes/' | relative_url }}">Working notes</a> on spectral embeddings of random
+  graphs, mostly from a long-running reading group with Allen Gorin.
+</p>
