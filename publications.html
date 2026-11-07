@@ -36,10 +36,14 @@ permalink: /publications/
   <li>Roy, D., Patel, R., DeCamp, P., Kubat, R., Fleischman, M., <span class="me">Roy, B. C.</span>, Mavridis, N., Tellex, S., Salata, A., Guinness, J., Levit, M., and Gorniak, P. (2006). The Human Speechome Project. <span class="venue">CogSci 2006</span>. <span class="tag">[<a href="{{ p }}cogsci06.pdf">PDF</a>]</span></li>
 </ul>
 
-<h2>Technical reports</h2>
+<h2 id="notes-and-reports">Notes and technical reports</h2>
 <ul class="pubs">
-  <li><span class="me">Roy, B. C.</span> (2011). <a href="{{ p }}bcroy_expected-entropy.pdf">Bounds on the expected entropy and KL-divergence of sampled multinomial distributions</a>. <span class="tag">Unpublished draft.</span></li>
+  {%- for post in site.posts %}
+  <li><span class="me">Roy, B. C.</span> ({{ post.date | date: "%Y" }}). <a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>. <span class="tag">Working note.</span></li>
+  {%- endfor %}
+  <li><span class="me">Roy, B. C.</span> (2011). <a href="{{ p }}bcroy_expected-entropy.pdf">Bounds on the expected entropy and KL-divergence of sampled multinomial distributions</a>. <span class="tag">Technical report (unpublished draft).</span></li>
 </ul>
+<p class="tag">The notes are exploratory and may contain errors; see <a href="{{ '/notes/' | relative_url }}">Notes</a>.</p>
 
 <h2>Theses</h2>
 <ul class="pubs">
