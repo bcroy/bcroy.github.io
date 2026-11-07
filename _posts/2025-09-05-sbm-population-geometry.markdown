@@ -1,10 +1,10 @@
 ---
 title: "Where SBM nodes land: the population geometry of spectral embeddings"
-date: 2026-11-03 09:00:00 -0500
+date: 2025-09-05 12:00:00 -0400
 categories: RDPGs
 ---
 
-_These are standard results (see Athreya et al., 2018, and Sussman et al., 2012). I work them out here for the stochastic block model because the block-level view makes the geometry easy to see. First drafted August 2025._
+_These are standard results (see Athreya et al., 2018, and Sussman et al., 2012). I work them out here for the stochastic block model because the block-level view makes the geometry easy to see. Written August–September 2025; edited for posting in November 2026._
 
 * [table of contents]
 {:toc}
